@@ -9,3 +9,9 @@
 [2026-12-03 11:22:06] quant_dashboard: Committing: docs: 一键导入 C2 验收通过 + C3 日常卡每周导入改为桌面一键导入 (STATUS / 实施日志 / 方案)
 [2026-12-03 11:22:06] quant_dashboard: PUSHED at c6a92f9
 [2026-12-03 11:22:06] --- Processing: NEWS ---
+[2026-12-03 11:22:06] NEWS: Committing: docs: 一键导入 C2 验收通过 + C3 日常卡每周导入改为桌面一键导入 (STATUS / 实施日志 / 方案)
+[2026-12-03 11:22:06] NEWS: PUSHED at 0667d15
+[2026-12-03 11:22:06] quant_dashboard: PUSHED
+[2026-12-03 11:22:06] NEWS: PUSHED
+[2026-12-03 11:22:06] Pushed: 2  Errors: 0  Exit: 0
+[2026-12-03 11:22:06] ===== AlphaCore Push v4.1 finished =====
