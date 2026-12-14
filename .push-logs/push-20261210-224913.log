@@ -9,3 +9,9 @@
 [2026-12-10 22:49:13] quant_dashboard: Committing: data: 海外ERP月度数据更新
 [2026-12-10 22:49:13] quant_dashboard: PUSHED at 40293b3
 [2026-12-10 22:49:13] --- Processing: NEWS ---
+[2026-12-10 22:49:13] NEWS: Committing: data: 海外ERP月度数据更新
+[2026-12-10 22:49:13] NEWS: PUSHED at 2d4d184
+[2026-12-10 22:49:13] quant_dashboard: PUSHED
+[2026-12-10 22:49:13] NEWS: PUSHED
+[2026-12-10 22:49:13] Pushed: 2  Errors: 0  Exit: 0
+[2026-12-10 22:49:13] ===== AlphaCore Push v4.1 finished =====
