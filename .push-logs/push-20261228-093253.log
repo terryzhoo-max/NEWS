@@ -1,0 +1,10 @@
+[2026-12-28 09:32:52] ===== AlphaCore Push v4.1 started =====
+[2026-12-28 09:32:52] Script root: D:\FIONA\google AI
+[2026-12-28 09:32:52] Git: git version 2.54.0.windows.1
+[2026-12-28 09:32:52] --- Processing: quant_dashboard ---
+[2026-12-28 09:32:52] quant_dashboard: pre-push check started
+[2026-12-28 09:33:00] pre-push: 用户选择全部加入 (8 个文件)
+[2026-12-28 09:37:00] pre-push: 快照测试 240s | AST: 通过 | pytest: 退出码 1 | production_check: 通过 | 前端: 68/68 通过
+[2026-12-28 09:37:00] pre-push: 失败 pytest: 退出码 1, 见上方输出
+[2026-12-28 09:32:52] [FAIL] quant_dashboard: pre-push check failed
+[2026-12-28 09:32:52] --- Processing: NEWS ---
